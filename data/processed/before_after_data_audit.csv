@@ -1,0 +1,5 @@
+stage,row_count,description
+Raw orders,340249,Original dataset
+After order ID deduplication,336547,One record per unique order ID
+Production orders,335647,Test orders excluded
+Delivered production orders,316981,"Only delivered, non-test orders"

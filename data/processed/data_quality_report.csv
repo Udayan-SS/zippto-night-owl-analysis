@@ -1,0 +1,8 @@
+issue,rows_affected,treatment
+Duplicate order IDs,3702,Deduplicated by order_id; preferred app over legacy_pos
+Non-standard city names,102359,Standardised city spellings into four canonical cities
+UTC timestamps,102224,Converted legacy_pos UTC timestamps into Asia/Kolkata
+Refund records,10005,Retained as separate negative GMV records and linked to original orders
+Test orders,900,Excluded from production analysis
+Missing delivered_minutes,18921,Retained non-delivered statuses in the all-orders dataset; excluded from delivered-order analysis
+Missing promo_code,280899,Interpreted as no promotion rather than missing business data

@@ -1,0 +1,13 @@
+question,business_question,answer
+Q1,How many delivered orders remain after cleaning?,"316,981 orders"
+Q2,Which city has the highest net GMV since launch?,"Bengaluru — ₹32,123,771.74"
+Q3,What is the night share of orders since launch?,16.89%
+Q4,What is AOV for night vs day?,Night ₹475.08 | Day ₹575.30
+Q5,What is on-time delivery for night vs day?,Night 80.31% | Day 66.58%
+Q6,What is contribution margin per order?,Night -₹21.52 | Day +₹97.17
+Q7,Which city has the lowest night margin per order?,Hyderabad — ₹-52.14
+Q8,What is the night customer repeat rate?,85.72%
+Q9,What is the refund rate for night vs day?,Night 2.72% | Day 1.81%
+Q10,How many duplicate order rows were removed?,"3,702"
+Q11,How many raw rows had UTC timestamps?,"102,224"
+Q12,What is the free-delivery night-order lift?,14.85%
